@@ -1,0 +1,44 @@
+[
+  {
+    "testCase": "Create post for user 1",
+    "request": {
+      "userId": 1,
+      "title": "Banking Automation",
+      "body": "Testing banking API with REST Assured"
+    },
+    "expected": {
+      "statusCode": 201,
+      "userId": 1,
+      "title": "Banking Automation",
+      "body": "Testing banking API with REST Assured"
+    }
+  },
+  {
+    "testCase": "Create post for user 2",
+    "request": {
+      "userId": 2,
+      "title": "Customer Management",
+      "body": "Testing customer management API"
+    },
+    "expected": {
+      "statusCode": 201,
+      "userId": 2,
+      "title": "Customer Management",
+      "body": "Testing customer management API"
+    }
+  },
+  {
+    "testCase": "Create post for user 3",
+    "request": {
+      "userId": 3,
+      "title": "Account Management",
+      "body": "Testing account management API"
+    },
+    "expected": {
+      "statusCode": 201,
+      "userId": 3,
+      "title": "Account Management",
+      "body": "Testing account management API"
+    }
+  }
+]
